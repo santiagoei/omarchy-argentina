@@ -35,6 +35,20 @@ so the alphabetical cycle runs first-pick first: `01_arg_bsas_obelisco.webp`
 opens the theme. The light sister shares this exact pool, renumbered
 around its own opener.
 
+## Screensaver
+
+The theme includes matching screensaver art, but Omarchy doesn't apply it with
+the theme. To use it, back up your current screensaver and copy this one over:
+
+```bash
+cp ~/.config/omarchy/branding/screensaver.txt ~/.config/omarchy/branding/screensaver.txt.bak
+cp ~/.config/omarchy/themes/argentina/screensaver.txt ~/.config/omarchy/branding/screensaver.txt
+omarchy-launch-screensaver force
+```
+
+It stays in place when you switch themes. To go back to Omarchy's default, run
+`omarchy branding screensaver reset`.
+
 ## Sister theme
 
 [omarchy-argentina-light](https://github.com/santiagoei/omarchy-argentina-light.git) — the light variant: celeste and white.
